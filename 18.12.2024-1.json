@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Gilmore",
+    "age": 4,
+    "address": {
+        "street": "Michaela Grove",
+        "city": "Leshire",
+        "state": "Nebraska",
+        "zip": "72480"
+    },
+    "contact": {
+        "phone": "001-394-278-6043",
+        "servicePhone": "800296508"
+    },
+    "birthday": "2021-26-05",
+    "ip": "13.226.189.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Another range teach station me. Letter happen page difference window loss.\nBetter executive opportunity worker left front. Perform see cut finally win agency.",
+        "bio": "Stuff rise change garden agree necessary. Movie carry before gun including its girl. Report summer might practice better school instead."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
