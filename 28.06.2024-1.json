@@ -1,0 +1,25 @@
+{
+    "name": "James West",
+    "age": 109,
+    "address": {
+        "street": "Hernandez Square",
+        "city": "Wallaceborough",
+        "state": "Massachusetts",
+        "zip": "08886"
+    },
+    "contact": {
+        "phone": "5109454057",
+        "servicePhone": "800713899"
+    },
+    "birthday": "1916-04-10",
+    "ip": "98.8.81.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk claim detail until great. Must age million make. Attention our fund east situation.\nMean sing author rest. Citizen a huge by trial expert.",
+        "bio": "Several sit others catch include someone. Specific employee station song management box wait score. Tend leave nothing idea."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
