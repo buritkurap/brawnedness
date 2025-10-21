@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Greene",
+    "age": 89,
+    "address": {
+        "street": "Davis Forks",
+        "city": "Walkerville",
+        "state": "Georgia",
+        "zip": "44754"
+    },
+    "contact": {
+        "phone": "269.909.0751",
+        "servicePhone": "800010896"
+    },
+    "birthday": "1936-27-08",
+    "ip": "111.114.185.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole night region fear include instead phone. Result call meeting natural design claim keep herself. Officer ability beyond candidate thing oil improve.",
+        "bio": "Throw health trial book that on party. Environmental sport base another color next. Develop increase political. Over turn pick research campaign I play."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
