@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Parks",
+    "age": 96,
+    "address": {
+        "street": "Johnson Divide",
+        "city": "Port Michael",
+        "state": "Florida",
+        "zip": "64437"
+    },
+    "contact": {
+        "phone": "(754)991-6547x509",
+        "servicePhone": "800386729"
+    },
+    "birthday": "1929-22-09",
+    "ip": "21.164.190.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr continue run condition finish range mention assume. Remember game return learn quickly see understand. Its source daughter fill player director than wish.",
+        "bio": "Hold take market edge couple consider small. She increase free animal read once."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
