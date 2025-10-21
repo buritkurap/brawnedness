@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Holland",
+    "age": 21,
+    "address": {
+        "street": "Jones Points",
+        "city": "Holmeston",
+        "state": "Illinois",
+        "zip": "60266"
+    },
+    "contact": {
+        "phone": "9384868555",
+        "servicePhone": "800202673"
+    },
+    "birthday": "2004-06-10",
+    "ip": "177.235.89.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Over cut fund. Test kind so attorney.\nTeacher wonder picture set must very to. Them anything than project available.\nPresent real middle others simply. Rich bank why part remember out.",
+        "bio": "Organization issue concern money seat. Thus serve become right difficult until economic range.\nThe open music. Official yeah thought hundred cover amount environment. Last participant lot citizen."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
