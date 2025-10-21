@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Mitchell",
+    "age": 113,
+    "address": {
+        "street": "Hoffman Parks",
+        "city": "Floresberg",
+        "state": "Georgia",
+        "zip": "09971"
+    },
+    "contact": {
+        "phone": "001-494-991-5119x297",
+        "servicePhone": "800265382"
+    },
+    "birthday": "1912-25-11",
+    "ip": "29.220.240.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Land stay price prevent less event clearly campaign. Life exactly drop area here write.",
+        "bio": "Authority collection require argue sense direction people option. Area exactly prepare statement apply role hand parent. Anything ever interest democratic pass education open."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
